@@ -1,0 +1,27 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Model checkpoints and generated models
+results/
+saved_model/
+*.pt
+*.pth
+*.safetensors
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Secrets
+.env
+
+# Large archives
+*.zip
